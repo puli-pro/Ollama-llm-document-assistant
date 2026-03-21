@@ -1,0 +1,15 @@
+numpy
+pandas
+openpyxl
+requests
+PyPDF2
+python-docx
+beautifulsoup4
+lxml
+flask
+flask-cors
+werkzeug
+matplotlib
+fpdf
+python-dotenv
+
